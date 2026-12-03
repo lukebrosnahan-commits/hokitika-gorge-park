@@ -2,16 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hokitika Gorge Park</title>
+<title>Hokitika Gorge Park | Te Kete o Te Taiao</title>
 <style>
 *{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#eef4f0;color:#1b2a21;line-height:1.5}
 header{background:linear-gradient(135deg,#12291c,#1b4332);color:#fff;text-align:center;padding:2.5rem 1rem;border-bottom:5px solid #38bdf8}
-.logo-circle{width:90px;height:90px;background:#0284c7;border:3px solid #7dd3fc;border-radius:50%;margin:0 auto .8rem;display:flex;align-items:center;justify-content:center;font-size:2.5rem}
-.slogan{color:#7dd3fc;font-style:italic;font-size:1.1rem}
-.bar{background:#0f172a;color:#e2e8f0;padding:.7rem;text-align:center;font-size:.88rem}
-.wrap{max-width:900px;margin:1.5rem auto;padding:0 1rem}.card{background:#fff;border-radius:12px;padding:1.6rem;margin-bottom:1.5rem;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+header img{width:130px;height:130px;object-fit:cover;border-radius:50%;border:3px solid #38bdf8;background:#0f172a;margin-bottom:.6rem}
+.slogan{color:#7dd3fc;font-style:italic;font-size:1.15rem}
+.bar{background:#0f172a;color:#e2e8f0;padding:.75rem;text-align:center;font-size:.9rem}
+.wrap{max-width:940px;margin:1.5rem auto;padding:0 1rem}.card{background:#fff;border-radius:12px;padding:1.6rem;margin-bottom:1.5rem;box-shadow:0 4px 12px rgba(0,0,0,.06)}
 h2{color:#12291c;border-bottom:2px solid #38bdf8;padding-bottom:.4rem;margin-top:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.gal{background:#f8faf9;border-radius:10px;overflow:hidden;border:1px solid #cbd5e1}
+.gal img{width:100%;height:200px;object-fit:cover;display:block}
+.gal div{padding:1rem}.gal h4{margin:0 0 .3rem;color:#12291c}.gal p{margin:0;font-size:.9rem;color:#475569}
 .box{background:#f8faf9;border-left:4px solid #0284c7;padding:.9rem;border-radius:6px;font-size:.93rem}
 .tbox{border:2px dashed #2d6a4f;padding:1.2rem;border-radius:10px;text-align:center;background:#f9fbf9}
 .price{font-size:1.9rem;font-weight:800;color:#0369a1;margin:.3rem 0}
@@ -27,13 +30,30 @@ footer{text-align:center;padding:1.5rem;background:#12291c;color:#cbd5e1;font-si
 </head>
 <body>
 <header>
-  <div class="logo-circle">🌿</div>
+  <img src="logo.png" alt="Hokitika Gorge Park Logo" onerror="this.src='https://wikimedia.org'">
   <h1>HOKITIKA GORGE PARK</h1>
   <p><em>Te Kete o Te Taiao</em> • West Coast, Aotearoa</p>
   <p class="slogan">"Ride the glacier's flow. Protect the forest below."</p>
 </header>
 <div class="bar">🟢 Gorge Water: 14°C Vivid Turquoise | 🟢 Didymo Biosecurity: 100% Clear | ⚡ Solar & Micro-Hydro: 98%</div>
 <div class="wrap">
+  <div class="card">
+    <h2>Park Attractions & Photo Gallery</h2>
+    <div class="grid">
+      <div class="gal">
+        <img src="https://wikimedia.org" alt="Turquoise Gorge Water">
+        <div><h4>🌊 Glacial Turquoise Lagoon</h4><p>Underwater boulder baffles slow the Southern Alps glacial meltwater into a calm, swimmable and kayak-safe lagoon.</p></div>
+      </div>
+      <div class="gal">
+        <img src="https://wikimedia.org" alt="Canopy Swingbridge and Zipline">
+        <div><h4>🌲 Canopy Bridges & Zipline</h4><p>Elevated walkways and nail-free tree-hugger platforms protect podocarp roots above our predator-free kiwi sanctuary.</p></div>
+      </div>
+      <div class="gal">
+        <img src="https://wikimedia.org" alt="Natural Smooth Rock Waterslide">
+        <div><h4>🛝 Smooth Granite Waterslide</h4><p>Natural bedrock chute kept wet by a closed-loop solar-pumped water film emptying safely into the sheltered lagoon.</p></div>
+      </div>
+    </div>
+  </div>
   <div class="card">
     <h2>Park Zones & Earth Systems</h2>
     <div class="grid">
@@ -69,13 +89,6 @@ footer{text-align:center;padding:1.5rem;background:#12291c;color:#cbd5e1;font-si
       <p id="rd"></p>
       <p><strong>🎟️ DIGITAL PASS #HGP-8492</strong> — Show at Hokitika Cafés for 10% off!</p>
       <button type="button" class="btn" onclick="resetForm()">Book Another Pass</button>
-    </div>
-  </div>
-  <div class="card">
-    <h2>Visitor Reviews</h2>
-    <div class="grid">
-      <div class="box">⭐⭐⭐⭐⭐<br>"The smooth granite waterslide into the bright blue lagoon is unreal! Love that 25% funds kiwi trapping." — <strong>Tāne M.</strong></div>
-      <div class="box">⭐⭐⭐⭐⭐<br>"Zero cars on the road, nail-free canopy platforms, and genuine Ngāti Waewae partnership." — <strong>Sarah K.</strong></div>
     </div>
   </div>
 </div>
