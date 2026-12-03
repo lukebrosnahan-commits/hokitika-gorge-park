@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hokitika Gorge Park | Te Kete o Te Taiao</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f4f7f4; color: #1e2d24; line-height: 1.6; }
+    header { background: #163020; color: white; text-align: center; padding: 3rem 1rem; }
+    header img { width: 130px; border-radius: 50%; border: 3px solid #6bb8c9; margin-bottom: 1rem; }
+    header h1 { margin: 0.2rem 0; font-size: 2.5rem; }
+    .slogan { color: #8be0f2; font-style: italic; font-size: 1.2rem; }
+    .container { max-width: 950px; margin: 2rem auto; padding: 0 1.5rem; }
+    .card { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+    h2 { color: #163020; border-bottom: 2px solid #6bb8c9; padding-bottom: 0.5rem; }
+    img.responsive { width: 100%; border-radius: 8px; margin: 1rem 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .ticket-box { border: 2px dashed #2e5a44; padding: 1.5rem; border-radius: 10px; text-align: center; background: #f9fbf9; }
+    .price { font-size: 2rem; font-weight: bold; color: #0e7490; }
+    button { background: #0e7490; color: white; border: none; padding: 0.8rem 1.5rem; font-size: 1rem; border-radius: 6px; cursor: pointer; margin-top: 0.8rem; }
+    button:hover { background: #163020; }
+    footer { text-align: center; padding: 2rem; background: #163020; color: #cbd5e1; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Hokitika Gorge Park Logo">
+  <h1>HOKITIKA GORGE PARK</h1>
+  <p><em>Te Kete o Te Taiao</em> • West Coast, Aotearoa</p>
+  <p class="slogan">"Ride the glacier's flow. Protect the forest below."</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Interactive Park Map & Kaitiakitanga</h2>
+    <p>Explore our zero-emission, solar-and-hydro powered eco-adventure park co-designed with Ngāti Waewae / Ngāi Tahu.</p>
+    <img src="map.png" alt="Hokitika Gorge Park Annotated Map" class="responsive">
+    <ul>
+      <li><strong>[1] Welcome Whare & Solar/Hydro Hub:</strong> 100% clean off-grid energy & electric town shuttle drop-off.</li>
+      <li><strong>[2] Waharoa & Biosecurity Station:</strong> Honouring kaitiakitanga & washing boots/kayaks to stop Didymo.</li>
+      <li><strong>[3] Canopy Walk, High Ropes & Zipline:</strong> Nail-free tree platforms above a predator-free kiwi sanctuary.</li>
+      <li><strong>[4] Sheltered Glacial Kayak Lagoon:</strong> Underwater rock baffles calm the turquoise water for safe paddling.</li>
+      <li><strong>[5] Smooth Granite Natural Slide:</strong> Closed-loop solar-pumped water film over natural bedrock.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Book Your Timed-Entry Pass</h2>
+    <p>All tickets include electric shuttle transport from Hokitika i-SITE, plantable mānuka seed-paper passes, and 10% off town cafés.</p>
+    <div class="grid">
+      <div class="ticket-box">
+        <img src="ticket-u18.png" alt="Under 18 Pass" class="responsive">
+        <h3>Under 18 Pass</h3>
+        <div class="price">$16.50 NZD</div>
+        <button onclick="book('Under 18 Pass ($16.50)')">Book Under 18 Pass</button>
+      </div>
+      <div class="ticket-box">
+        <img src="ticket-o18.png" alt="Over 18 Pass" class="responsive">
+        <h3>Over 18 Pass</h3>
+        <div class="price">$18.00 NZD</div>
+        <button onclick="book('Over 18 Pass ($18.00)')">Book Over 18 Pass</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>Tiaki Promise Partner • 25% of every ticket funds predator trapping & native kiwi protection • 50% off for West Coast locals</p>
+</footer>
+
+<script>
+  function book(passType) {
+    alert("Kia ora! Your " + passType + " is reserved.\n\nRemember: Scrub your boots at the Waharoa and catch the 10:00 AM Electric Shuttle from Hokitika i-SITE!");
+  }
+</script>
+
+</body>
+</html>
