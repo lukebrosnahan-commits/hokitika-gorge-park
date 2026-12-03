@@ -6,49 +6,49 @@
   <title>Hokitika Gorge Park | Te Kete o Te Taiao</title>
   <style>
     * { box-sizing: border-box; }
-    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f2f6f3; color: #1b2a21; line-height: 1.6; }
-    header { background: linear-gradient(135deg, #12291c, #1b4332); color: white; text-align: center; padding: 3rem 1rem; border-bottom: 5px solid #38bdf8; }
-    header img { width: 130px; border-radius: 50%; border: 3px solid #38bdf8; margin-bottom: 0.8rem; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
-    header h1 { margin: 0.2rem 0; font-size: 2.5rem; letter-spacing: 1px; }
-    .slogan { color: #7dd3fc; font-style: italic; font-size: 1.2rem; margin-top: 0.5rem; }
-    .badge-bar { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; margin-top: 1.2rem; }
-    .badge { background: rgba(255,255,255,0.12); padding: 0.35rem 0.9rem; border-radius: 999px; font-size: 0.85rem; border: 1px solid rgba(125,211,252,0.4); }
-    .status-bar { background: #0f172a; color: #e2e8f0; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; padding: 0.8rem 1rem; font-size: 0.9rem; border-bottom: 2px solid #0284c7; }
-    .status-dot { color: #4ade80; font-weight: bold; }
-    .container { max-width: 1000px; margin: 2rem auto; padding: 0 1.2rem; }
-    .card { background: white; border-radius: 14px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
-    h2 { color: #12291c; border-bottom: 2px solid #38bdf8; padding-bottom: 0.5rem; margin-top: 0; }
-    img.responsive { width: 100%; border-radius: 10px; margin: 0.8rem 0; display: block; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    body { font-family: system-ui, sans-serif; margin: 0; background: #f2f6f3; color: #1b2a21; line-height: 1.5; }
+    header { background: linear-gradient(135deg, #12291c, #1b4332); color: white; text-align: center; padding: 2.5rem 1rem; border-bottom: 5px solid #38bdf8; }
+    header img { width: 130px; height: 130px; object-fit: cover; border-radius: 50%; border: 3px solid #38bdf8; margin-bottom: 0.8rem; }
+    header h1 { margin: 0.2rem 0; font-size: 2.4rem; }
+    .slogan { color: #7dd3fc; font-style: italic; font-size: 1.15rem; }
+    .badge-bar, .status-bar { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; }
+    .badge-bar { margin-top: 1rem; }
+    .badge { background: rgba(255,255,255,0.12); padding: 0.3rem 0.8rem; border-radius: 99px; font-size: 0.85rem; border: 1px solid rgba(125,211,252,0.4); }
+    .status-bar { background: #0f172a; color: #e2e8f0; padding: 0.7rem 1rem; font-size: 0.9rem; gap: 1.5rem; }
+    .dot { color: #4ade80; }
+    .container { max-width: 980px; margin: 2rem auto; padding: 0 1rem; }
+    .card { background: white; border-radius: 14px; padding: 1.8rem; margin-bottom: 1.8rem; box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
+    h2 { color: #12291c; border-bottom: 2px solid #38bdf8; padding-bottom: 0.4rem; margin-top: 0; }
+    img.resp { width: 100%; border-radius: 10px; margin: 0.8rem 0; display: block; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.2rem; }
     .gallery-card { background: #f8faf9; border-radius: 10px; overflow: hidden; border: 1px solid #e2e8f0; }
-    .gallery-card img { width: 100%; height: 210px; object-fit: cover; display: block; }
-    .gallery-card .caption { padding: 1rem; }
+    .gallery-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+    .gallery-card div { padding: 1rem; }
     .gallery-card h4 { margin: 0 0 0.3rem 0; color: #12291c; }
     .gallery-card p { margin: 0; font-size: 0.9rem; color: #475569; }
-    .info-box { background: #f8faf9; border-left: 4px solid #0284c7; padding: 1rem 1.2rem; border-radius: 6px; }
-    .review-box { background: #f0fdf4; border: 1px solid #bbf7d0; padding: 1.2rem; border-radius: 10px; }
-    .stars { color: #eab308; font-size: 1.1rem; margin-bottom: 0.4rem; }
-    .ticket-box { border: 2px dashed #2d6a4f; padding: 1.5rem; border-radius: 12px; text-align: center; background: #f9fbf9; }
-    .price { font-size: 2rem; font-weight: 800; color: #0369a1; margin: 0.4rem 0; }
-    .qty-row { display: flex; justify-content: center; align-items: center; gap: 0.8rem; margin-top: 0.8rem; }
-    .qty-btn { width: 36px; height: 36px; border-radius: 50%; border: none; background: #1b4332; color: white; font-size: 1.2rem; cursor: pointer; }
-    .qty-btn:hover { background: #0369a1; }
-    .qty-num { font-size: 1.3rem; font-weight: bold; min-width: 24px; }
-    .local-toggle { background: #e0f2fe; padding: 0.8rem 1rem; border-radius: 8px; margin-top: 1.2rem; display: flex; align-items: center; justify-content: center; gap: 0.6rem; font-weight: 600; color: #0c4a6e; cursor: pointer; }
-    .checkout-bar { background: #12291c; color: white; padding: 1.2rem 1.5rem; border-radius: 10px; margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
-    .pay-btn { background: #0284c7; color: white; border: none; padding: 0.9rem 1.8rem; font-size: 1.05rem; font-weight: bold; border-radius: 8px; cursor: pointer; }
+    .info-box { background: #f8faf9; border-left: 4px solid #0284c7; padding: 0.9rem 1.1rem; border-radius: 6px; font-size: 0.95rem; }
+    .review-box { background: #f0fdf4; border: 1px solid #bbf7d0; padding: 1.1rem; border-radius: 10px; }
+    .stars { color: #eab308; font-size: 1.1rem; }
+    .ticket-box { border: 2px dashed #2d6a4f; padding: 1.4rem; border-radius: 12px; text-align: center; background: #f9fbf9; }
+    .price { font-size: 1.9rem; font-weight: 800; color: #0369a1; margin: 0.4rem 0; }
+    .qty-row { display: flex; justify-content: center; align-items: center; gap: 0.8rem; margin-top: 0.6rem; }
+    .qty-btn { width: 34px; height: 34px; border-radius: 50%; border: none; background: #1b4332; color: white; font-size: 1.2rem; cursor: pointer; }
+    .qty-num { font-size: 1.25rem; font-weight: bold; min-width: 24px; }
+    .local-toggle { background: #e0f2fe; padding: 0.8rem; border-radius: 8px; margin-top: 1.2rem; display: flex; align-items: center; justify-content: center; gap: 0.6rem; font-weight: 600; color: #0c4a6e; cursor: pointer; }
+    .checkout-bar { background: #12291c; color: white; padding: 1.2rem 1.5rem; border-radius: 10px; margin-top: 1.2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .pay-btn { background: #0284c7; color: white; border: none; padding: 0.85rem 1.6rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; }
     .pay-btn:hover { background: #38bdf8; color: #0f172a; }
-    .impact-bar { display: flex; height: 28px; border-radius: 999px; overflow: hidden; margin: 1rem 0; font-size: 0.82rem; font-weight: bold; color: white; text-align: center; line-height: 28px; }
+    .impact-bar { display: flex; height: 28px; border-radius: 99px; overflow: hidden; margin: 1rem 0; font-size: 0.8rem; font-weight: bold; color: white; text-align: center; line-height: 28px; }
     .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.65); justify-content: center; align-items: center; padding: 1rem; z-index: 999; }
-    .modal { background: white; max-width: 440px; width: 100%; border-radius: 14px; padding: 1.8rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3); position: relative; }
-    .close-btn { position: absolute; top: 14px; right: 16px; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #64748b; }
-    .form-group { margin-bottom: 1rem; text-align: left; }
-    .form-group label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.3rem; color: #334155; }
-    .form-group input, .form-group select { width: 100%; padding: 0.65rem; border: 1.5px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
-    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-    .demo-hint { background: #fef9c3; border: 1px solid #facc15; color: #854d0e; padding: 0.6rem; border-radius: 6px; font-size: 0.82rem; margin-bottom: 1rem; }
+    .modal { background: white; max-width: 420px; width: 100%; border-radius: 14px; padding: 1.6rem; position: relative; }
+    .close-btn { position: absolute; top: 12px; right: 15px; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+    .fg { margin-bottom: 0.9rem; }
+    .fg label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.25rem; }
+    .fg input, .fg select { width: 100%; padding: 0.6rem; border: 1.5px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+    .hint { background: #fef9c3; border: 1px solid #facc15; color: #854d0e; padding: 0.5rem; border-radius: 6px; font-size: 0.82rem; margin-bottom: 0.9rem; }
     .receipt { display: none; background: #ecfdf5; border: 2px solid #10b981; border-radius: 10px; padding: 1.2rem; text-align: center; }
-    footer { text-align: center; padding: 2rem 1rem; background: #12291c; color: #cbd5e1; font-size: 0.9rem; }
+    footer { text-align: center; padding: 1.8rem 1rem; background: #12291c; color: #cbd5e1; font-size: 0.9rem; }
   </style>
 </head>
 <body>
@@ -67,17 +67,16 @@
 </header>
 
 <div class="status-bar">
-  <div><span class="status-dot">●</span> Gorge Water: <strong>14°C Turquoise (Calm Baffles Active)</strong></div>
-  <div><span class="status-dot">●</span> Didymo Biosecurity: <strong>100% Clear</strong></div>
-  <div><span class="status-dot">●</span> Micro-Hydro & Solar Grid: <strong>98% Battery</strong></div>
+  <div><span class="dot">●</span> Gorge Water: <strong>14°C Turquoise (Calm Baffles Active)</strong></div>
+  <div><span class="dot">●</span> Didymo Biosecurity: <strong>100% Clear</strong></div>
+  <div><span class="dot">●</span> Solar & Hydro Grid: <strong>98% Charged</strong></div>
 </div>
 
 <div class="container">
-
   <div class="card">
     <h2>Interactive Park Map & Earth Systems</h2>
-    <p>Every feature at Hokitika Gorge Park is engineered to protect the <strong>Biosphere, Geosphere, Hydrosphere, and Atmosphere</strong> while supporting local West Coast communities.</p>
-    <img src="map.png" alt="Hokitika Gorge Park Annotated Map" class="responsive">
+    <p>Engineered to protect the <strong>Biosphere, Geosphere, Hydrosphere, and Atmosphere</strong> while supporting West Coast communities.</p>
+    <img src="map.png" alt="Hokitika Gorge Park Map" class="resp">
     <div class="grid">
       <div class="info-box"><strong>[1] Welcome Whare & Solar/Hydro Hub:</strong> Rooftop solar & a fish-friendly waterwheel generate 100% clean power.</div>
       <div class="info-box"><strong>[2] Waharoa & Biosecurity Station:</strong> Ngāti Waewae carved entrance + boot/kayak wash to stop Didymo ("rock snot").</div>
@@ -89,49 +88,37 @@
 
   <div class="card">
     <h2>Park Attractions & Photo Gallery</h2>
-    <p>Zoom in on our eco-engineered adventures—zero single-use plastics, zero tree damage, maximum thrills.</p>
     <div class="grid">
       <div class="gallery-card">
-        <img src="map.png" style="object-position: right bottom; transform: scale(1.35);" alt="Smooth Granite Natural Slide">
-        <div class="caption">
-          <h4>🌊 Smooth Granite Waterslide</h4>
-          <p>Carved along natural bedrock with closed-loop solar-pumped river water that empties into our calm lagoon.</p>
-        </div>
+        <img src="map.png" style="object-position: right bottom; transform: scale(1.4);" alt="Granite Waterslide">
+        <div><h4>🌊 Smooth Granite Waterslide</h4><p>Carved along natural bedrock with closed-loop solar-pumped river water emptying into our calm lagoon.</p></div>
       </div>
       <div class="gallery-card">
-        <img src="map.png" style="object-position: left top; transform: scale(1.35);" alt="Canopy Ropes and Zipline">
-        <div class="caption">
-          <h4>🌲 Canopy Zipline & High Ropes</h4>
-          <p>Suspended 25m high using nail-free tree-hugger slings above a fenced predator-free kiwi sanctuary.</p>
-        </div>
+        <img src="map.png" style="object-position: left top; transform: scale(1.4);" alt="Canopy Zipline">
+        <div><h4>🌲 Canopy Zipline & High Ropes</h4><p>Suspended 25m high using nail-free tree-hugger slings above a predator-free kiwi sanctuary.</p></div>
       </div>
       <div class="gallery-card">
-        <img src="map.png" style="object-position: left bottom; transform: scale(1.35);" alt="Waharoa and Micro-Hydro Hub">
-        <div class="caption">
-          <h4>⚡ Waharoa & Micro-Hydro Hub</h4>
-          <p>Carved Māori entranceway partnered with Ngāti Waewae, powered by a fish-friendly river waterwheel.</p>
-        </div>
+        <img src="map.png" style="object-position: left bottom; transform: scale(1.4);" alt="Waharoa Entrance">
+        <div><h4>⚡ Waharoa & Micro-Hydro Hub</h4><p>Carved Māori entranceway partnered with Ngāti Waewae, powered by a fish-friendly waterwheel.</p></div>
       </div>
     </div>
   </div>
 
   <div class="card">
     <h2>Where Your Ticket Money Goes</h2>
-    <p>Every pass directly funds local rangatahi jobs, native kiwi protection, and mana whenua guardianship:</p>
     <div class="impact-bar">
-      <div style="width:60%; background:#1b4332;">60% Local Staff & Clean Power</div>
-      <div style="width:25%; background:#0284c7;">25% Kiwi & Forest Fund</div>
+      <div style="width:60%; background:#1b4332;">60% Local Staff & Power</div>
+      <div style="width:25%; background:#0284c7;">25% Kiwi Fund</div>
       <div style="width:15%; background:#b45309;">15% Mana Whenua</div>
     </div>
   </div>
 
-  <div class="card" id="tickets">
+  <div class="card">
     <h2>Book Your Timed-Entry Pass</h2>
-    <p>Includes electric shuttle from Hokitika i-SITE, plantable mānuka seed-paper ticket, and 10% off Hokitika cafés.</p>
-    
+    <p>Includes electric shuttle from Hokitika i-SITE, plantable mānuka seed-paper ticket, and 10% off town cafés.</p>
     <div class="grid">
       <div class="ticket-box">
-        <img src="ticket-u18.png" alt="Under 18 Pass" class="responsive">
+        <img src="ticket-u18.png" alt="Under 18 Pass" class="resp">
         <h3>Under 18 Pass</h3>
         <div class="price">$16.50 NZD</div>
         <div class="qty-row">
@@ -140,112 +127,24 @@
           <button class="qty-btn" onclick="changeQty('u18', 1)">+</button>
         </div>
       </div>
-
       <div class="ticket-box">
-        <img src="ticket-o18.png" alt="Over 18 Pass" class="responsive">
+        <img src="ticket-o18.png" alt="Over 18 Pass" class="resp">
         <h3>Over 18 Pass</h3>
-Use code with caution.
-$18.00 NZD
+        <div class="price">$18.00 NZD</div>
+        <div class="qty-row">
+          <button class="qty-btn" onclick="changeQty('o18', -1)">-</button>
+          <span class="qty-num" id="qty-o18">0</span>
+          <button class="qty-btn" onclick="changeQty('o18', 1)">+</button>
+        </div>
+      </div>
+    </div>
+    <label class="local-toggle"><input type="checkbox" id="localCheck" onchange="updateTotal()"> West Coast Local Resident (50% Kaitiaki Discount!)</label>
+    <div class="checkout-bar">
+      <div><small style="color:#94a3b8;">Total Amount (NZD)</small><div style="font-size:1.8rem; font-weight:bold;" id="totalDisplay">$16.50</div></div>
+      <button class="pay-btn" onclick="openCheckout()">Proceed to Checkout →</button>
+    </div>
+  </div>
 
--
-0
-+
-
-
-Total Amount (NZD)
-$16.50
-
-Proceed to Checkout →
-
-Visitor & Kaitiaki Reviews
-
-
-★★★★★
-"The smooth granite waterslide into the turquoise kayak lagoon is unreal—and knowing 25% of my $16.50 ticket goes straight to kiwi trapping makes it even better!"
-— Tāne M., Student Explorer
-
-
-★★★★★
-"Zero cars on the gorge road, nail-free platforms in the podocarp canopy, and genuine partnership with Ngāti Waewae. A+ Tourism NZ Challenge exemplar!"
-— Sarah K., Eco-Tourism Judge
-
-
-×
-Kaitiaki Eco-Pay Checkout
-School Demo Card: Use Card 929 • Exp 6/31 • CVC 482
-
-Visitor Name
-Shuttle Time from Hokitika Town
-9:30 AM Electric Shuttle
-11:00 AM Electric Shuttle
-1:30 PM Electric Shuttle
-
-
-Card Number
-Expiry (MM/YY)
-CVC
-Pay $16.50 NZD
-✅ Payment Approved!
-🎟️ DIGITAL PASS #HGP-8492
-
-Show at Welcome Whare & Hokitika Cafés for 10% off!
-
-Done
-
-
-Hokitika Gorge Park • Tiaki Promise Partner • Zero Single-Use Plastics • Built for the Tourism NZ Challenge
-let u18 = 1, o18 = 0;
-function changeQty(type, delta) {
-if (type === 'u18') u18 = Math.max(0, u18 + delta);
-if (type === 'o18') o18 = Math.max(0, o18 + delta);
-document.getElementById('qty-u18').innerText = u18;
-document.getElementById('qty-o18').innerText = o18;
-updateTotal();
-}
-function getTotal() {
-let raw = (u18 * 16.50) + (o18 * 18.00);
-if (document.getElementById('localCheck').checked) raw *= 0.5;
-return raw.toFixed(2);
-}
-function updateTotal() {
-const t = getTotal();
-document.getElementById('totalDisplay').innerText = '$' + t;
-document.getElementById('modalTotal').innerText = '$' + t;
-}
-function openCheckout() {
-if (u18 + o18 === 0) { alert("Please select at least 1 ticket first!"); return; }
-document.getElementById('paymentForm').style.display = 'block';
-document.getElementById('receiptBox').style.display = 'none';
-document.getElementById('errMsg').style.display = 'none';
-document.getElementById('checkoutModal').style.display = 'flex';
-}
-function closeCheckout() {
-document.getElementById('checkoutModal').style.display = 'none';
-}
-function processPayment() {
-const num = document.getElementById('cardNum').value.trim();
-const exp = document.getElementById('cardExp').value.trim();
-const cvc = document.getElementById('cardCvc').value.trim();
-const err = document.getElementById('errMsg');
-if (num !== '929' || exp !== '6/31' || cvc !== '482') {
-err.innerText = "❌ Card declined! Hint: Use Card 929, Exp 6/31, CVC 482.";
-err.style.display = 'block';
-return;
-}
-const name = document.getElementById('custName').value || "Guest";
-const shuttle = document.getElementById('shuttleTime').value;
-const total = getTotal();
-const kiwiCut = (total * 0.25).toFixed(2);
-document.getElementById('paymentForm').style.display = 'none';
-document.getElementById('receiptBox').style.display = 'block';
-document.getElementById('receiptDetails').innerHTML =
-Kia ora <strong>${name}</strong>!<br>Paid <strong>$${total} NZD</strong> (${u18} Under-18, ${o18} Over-18).<br> +
-<strong>$${kiwiCut} NZD</strong> just went straight to our Kiwi & Predator-Free Fund!<br> +
-Departure: <strong>${shuttle}</strong>.;
-}
-
-*(Note: I used zoomed-in crops of your `map.png` in the **Park Attractions & Photo Gallery** so it works right out of the box with the exact 4 images you already uploaded—no extra uploads needed!)*
-
-<FollowUp>
-Did the **updated page and fake checkout** work when you committed the changes?
-</FollowUp>
+  <div class="card">
+    <h2>Visitor & Kaitiaki Reviews</h2>
+    <div class="grid">
